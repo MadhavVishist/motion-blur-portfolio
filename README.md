@@ -22,22 +22,25 @@ python3 -m http.server 8080
 # Visit http://localhost:8080
 ```
 
-## Free hosting — GitHub Pages
+## Free hosting — GitHub Pages (recommended)
 
-1. Create a GitHub repo (e.g. `motion-blur-portfolio`)
-2. Push this folder:
+The repo includes a GitHub Actions workflow for automatic deployment. One-time setup:
 
 ```bash
-git init
-git add .
-git commit -m "Initial Motion Blur portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/motion-blur-portfolio.git
-git push -u origin main
+# 1. Log in to GitHub (one time)
+gh auth login
+
+# 2. Create repo and push — site goes live automatically
+gh repo create motion-blur-portfolio --public --source=. --push
+
+# 3. Enable Pages (GitHub Actions mode)
+gh api repos/{owner}/motion-blur-portfolio/pages -X POST \
+  -f build_type=workflow
 ```
 
-3. Go to **Settings → Pages → Source: Deploy from branch → main → / (root)**
-4. Your site will be live at `https://YOUR_USERNAME.github.io/motion-blur-portfolio/`
+Your site will be at: `https://YOUR_USERNAME.github.io/motion-blur-portfolio/`
+
+**Fastest alternative:** Drag the project folder onto [app.netlify.com/drop](https://app.netlify.com/drop) — instant free URL, no account needed for trial.
 
 ## Alternative free hosts
 
