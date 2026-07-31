@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Motion Blur — Movement direction, styling, casting, and dance choreography for TVC ads, music videos, movie songs, live concerts, and corporate shows.">
+  <title>Motion Blur | Movement Direction & Choreography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">MOTION BLUR</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="assets/hero/hero.jpg" alt="" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Since 2022</p>
+      <h1 class="hero-title">MOTION<br>BLUR</h1>
+      <p class="hero-services">Movement Direction · Styling · Casting · Dance Choreography</p>
+      <p class="hero-quote">Every movement, every frame and every performance is designed to tell a story.<br>Because great stories deserve unforgettable visuals.</p>
+      <a href="#work" class="btn btn-primary">View Our Work</a>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>As choreographers, we strive to infuse each dance routine with emotion, storytelling, and technical excellence.</p>
+          <p>Our directorial work focuses on bringing out the best in performers and capturing the essence of the music or story.</p>
+          <p>With a keen eye for detail and a passion for innovation, we excel in delivering exceptional and memorable experiences through our choreography and direction.</p>
+        </div>
+        <div class="about-services reveal">
+          <h2 class="section-label">Our Services</h2>
+          <ul class="service-list">
+            <li>Styling</li>
+            <li>Talent Casting</li>
+            <li>Movement Direction</li>
+            <li>Dance Choreography</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section categories" id="services">
+    <div class="container">
+      <h2 class="section-title reveal">Projects We Work On</h2>
+      <div class="category-grid">
+        <button class="category-card reveal active" data-filter="all">
+          <span class="category-name">All Work</span>
+        </button>
+        <button class="category-card reveal" data-filter="tvc">
+          <span class="category-name">TVC Ads</span>
+        </button>
+        <button class="category-card reveal" data-filter="music">
+          <span class="category-name">Music Videos</span>
+        </button>
+        <button class="category-card reveal" data-filter="movie">
+          <span class="category-name">Movie Songs</span>
+        </button>
+        <button class="category-card reveal" data-filter="concert">
+          <span class="category-name">Live Concerts</span>
+        </button>
+        <button class="category-card reveal" data-filter="corporate">
+          <span class="category-name">Corporate Shows</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section work" id="work">
+    <div class="container">
+      <h2 class="section-title reveal">Selected Work</h2>
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section team" id="team">
+    <div class="container">
+      <div class="team-intro reveal">
+        <h2 class="section-title">Meet the Minds Behind Motion Blur</h2>
+        <p>Three artists. Three journeys. One vision. Trained by the industry's best, driven by relentless hard work, and committed to creating work that speaks long after the music ends.</p>
+      </div>
+      <div class="team-grid" id="teamGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-corner contact-corner-tl"></div>
+        <div class="contact-corner contact-corner-br"></div>
+        <h2 class="contact-brand">MOTION BLUR</h2>
+        <h3 class="contact-title">Contact Us</h3>
+        <div class="contact-links">
+          <a href="mailto:motionblur369@gmail.com" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            motionblur369@gmail.com
+          </a>
+          <a href="tel:+917470696562" class="contact-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +91 7470696562
+          </a>
+        </div>
+        <div class="contact-social">
+          <a href="https://instagram.com/rocklee_india" target="_blank" rel="noopener">@rocklee_india</a>
+          <a href="https://instagram.com/Blue_theflava" target="_blank" rel="noopener">@Blue_theflava</a>
+          <a href="https://instagram.com/Zoobiiiiiie" target="_blank" rel="noopener">@Zoobiiiiiie</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2022–2026 Motion Blur. All rights reserved.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8250;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg">
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxSubtitle"></p>
+        <a href="#" id="lightboxVideo" class="btn btn-primary" target="_blank" rel="noopener" style="display:none">Watch Video</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
